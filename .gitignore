@@ -1,0 +1,26 @@
+# Build artifacts
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data / generated
+Cargo.lock
+.memory-brain-embeddings.json
+.memory-brain-index.json
+
+# Build artifacts
+target/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
